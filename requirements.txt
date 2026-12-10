@@ -1,0 +1,6 @@
+customtkinter
+demucs
+numpy
+pygame==2.6.1
+scipy
+soundfile
